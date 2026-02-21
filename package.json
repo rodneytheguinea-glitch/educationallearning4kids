@@ -1,18 +1,11 @@
 {
-  "name": "educational-learning-4-kids",
+  "name": "educationallearning4kids",
   "version": "1.0.0",
-  "description": "Interactive educational platform for children with safe content viewing",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
   "dependencies": {
     "express": "^4.18.2"
-  },
-  "engines": {
-    "node": ">=16.0.0"
-  },
-  "keywords": ["education", "kids", "learning", "interactive"],
-  "author": "Educational Learning 4 Kids Team",
-  "license": "MIT"
+  }
 }
