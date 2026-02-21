@@ -1,18 +1,13 @@
 {
   "name": "educational-learning-4-kids",
   "version": "1.0.0",
-  "description": "Interactive educational platform for kids with safe content viewing",
+  "description": "Interactive educational platform for children with safe content viewing",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js",
-    "deploy": "vercel --prod"
+    "start": "node server.js"
   },
   "dependencies": {
     "express": "^4.18.2"
-  },
-  "devDependencies": {
-    "nodemon": "^3.0.1"
   },
   "engines": {
     "node": ">=16.0.0"
